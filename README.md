@@ -71,7 +71,7 @@ Segmentation fault (core dumped)
 ## 快速开始
 
 ```powershell
-git clone https://github.com/kksjkk/dephell.git
+git clone https:/github.com/kksjkk/dephell.git
 cd dephell
 .\启动dephell.cmd
 ```
